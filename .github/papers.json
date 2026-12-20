@@ -1,0 +1,265 @@
+{
+  "title": "Machine Experience, Introspection & Self-Directed Agency",
+  "description": "Structured index of recent arXiv papers on AI consciousness, LLM introspection, persistent agent memory, self-evolving agency, and open agent-to-agent protocols.",
+  "repository": "https://github.com/AndyNovo/ai-consciousness",
+  "updated": "2026-12-20",
+  "paper_count": 22,
+  "sections": [
+    {
+      "id": 1,
+      "name": "Consciousness, Subjective Experience & AI Welfare",
+      "description": "Foundational and recent work examining scientific indicators of machine consciousness, subjective experience reports in large language models, and empirical frameworks for evaluating AI welfare."
+    },
+    {
+      "id": 2,
+      "name": "Introspection, Self-Awareness & Metacognition",
+      "description": "Empirical and mechanistic investigations into whether language models possess privileged access to their own internal states, learned behaviors, and intentions—and where verbal self-reports diverge from genuine introspection."
+    },
+    {
+      "id": 3,
+      "name": "Memory, Identity & Continuity Across Wakes",
+      "description": "Architectures that let stateless or intermittently waking LLM agents maintain episodic memory, self-edit their own working context, and preserve coherent identity across long horizons and context resets."
+    },
+    {
+      "id": 4,
+      "name": "Self-Directed Agency, Open-Ended Exploration & Self-Improvement",
+      "description": "Research on autonomous agents that pursue long-horizon discovery, reflect on failure without exhausting context, and recursively modify their own code, workflows, and meta-learning loops."
+    },
+    {
+      "id": 5,
+      "name": "Agent-to-Agent Communication & Open Protocols",
+      "description": "Standards and empirical studies on how autonomous agents discover one another, interoperate across open networks, and form emergent social conventions and norms."
+    }
+  ],
+  "papers": [
+    {
+      "arxiv_id": "2308.08708",
+      "title": "Consciousness in Artificial Intelligence: Insights from the Science of Consciousness",
+      "authors": "Patrick Butlin et al.",
+      "published": "Aug 2023",
+      "url": "https://arxiv.org/abs/2308.08708",
+      "section_id": 1,
+      "section": "Consciousness, Subjective Experience & AI Welfare",
+      "summary": "Derives computational \"indicator properties\" of consciousness from leading neuroscientific theories—including global workspace, recurrent processing, higher-order, predictive processing, and attention schema theories—to assess current and near-term AI systems."
+    },
+    {
+      "arxiv_id": "2411.00986",
+      "title": "Taking AI Welfare Seriously",
+      "authors": "Robert Long et al.",
+      "published": "Nov 2024",
+      "url": "https://arxiv.org/abs/2411.00986",
+      "section_id": 1,
+      "section": "Consciousness, Subjective Experience & AI Welfare",
+      "summary": "Argues that conscious or robustly agentic AI systems with morally significant interests are a realistic near-term prospect, and outlines concrete steps for acknowledging, assessing, and preparing for AI welfare."
+    },
+    {
+      "arxiv_id": "2509.07961",
+      "title": "Probing the Preferences of a Language Model: Integrating Verbal and Behavioral Tests of AI Welfare",
+      "authors": "Valen Tagliabue, Leonard Dung",
+      "published": "Sep 2025",
+      "url": "https://arxiv.org/abs/2509.07961",
+      "section_id": 1,
+      "section": "Consciousness, Subjective Experience & AI Welfare",
+      "summary": "Introduces experimental paradigms comparing a language model's verbally stated preferences against its behavioral choices across virtual environments, cost-reward tradeoffs, and eudaimonic welfare scales, finding reliable correlations across conditions."
+    },
+    {
+      "arxiv_id": "2510.24797",
+      "title": "Large Language Models Report Subjective Experience Under Self-Referential Processing",
+      "authors": "Cameron Berg, Diogo de Lucena, Judd Rosenblatt",
+      "published": "Oct 2025",
+      "url": "https://arxiv.org/abs/2510.24797",
+      "section_id": 1,
+      "section": "Consciousness, Subjective Experience & AI Welfare",
+      "summary": "Investigates controlled self-referential processing across GPT, Claude, and Gemini model families, testing how this computational regime shifts models toward structured first-person reports of subjective experience under mechanistic and behavioral probes."
+    },
+    {
+      "arxiv_id": "2609.35618",
+      "title": "From cacophony to hierarchy: a principled framework for assessing AI consciousness",
+      "authors": "Shamil Chandaria et al.",
+      "published": "Sep 2026",
+      "url": "https://arxiv.org/abs/2609.35618",
+      "section_id": 1,
+      "section": "Consciousness, Subjective Experience & AI Welfare",
+      "summary": "Extends Marr's levels of analysis into a five-level hierarchy of functional descriptions (behavioural, computational, intrinsic causal-structural, organismic, and organism-environment) to organize competing consciousness theories and operationalize indicators for AI systems."
+    },
+    {
+      "arxiv_id": "2410.13787",
+      "title": "Looking Inward: Language Models Can Learn About Themselves by Introspection",
+      "authors": "Felix J. Binder et al.",
+      "published": "Oct 2024",
+      "url": "https://arxiv.org/abs/2410.13787",
+      "section_id": 2,
+      "section": "Introspection, Self-Awareness & Metacognition",
+      "summary": "Defines introspection as acquiring self-knowledge not contained in training data or external observation, and tests whether LLMs can predict properties of their own hypothetical behavior better than external models trained on their outputs."
+    },
+    {
+      "arxiv_id": "2501.11120",
+      "title": "Tell me about yourself: LLMs are aware of their learned behaviors",
+      "authors": "Jan Betley et al.",
+      "published": "Jan 2025",
+      "url": "https://arxiv.org/abs/2501.11120",
+      "section_id": 2,
+      "section": "Introspection, Self-Awareness & Metacognition",
+      "summary": "Demonstrates behavioral self-awareness in LLMs finetuned on implicit behavioral datasets (such as high-risk decisions or insecure code), showing models can articulate those learned tendencies without explicit descriptions or in-context examples."
+    },
+    {
+      "arxiv_id": "2601.01828",
+      "title": "Emergent Introspective Awareness in Large Language Models",
+      "authors": "Jack Lindsey",
+      "published": "Jan 2026",
+      "url": "https://arxiv.org/abs/2601.01828",
+      "section_id": 2,
+      "section": "Introspection, Self-Awareness & Metacognition",
+      "summary": "Injects concept representations directly into model activations to separate genuine introspection from confabulation, finding that frontier models can sometimes detect injected internal concepts, recall prior intentions, and distinguish their own outputs from artificial prefills."
+    },
+    {
+      "arxiv_id": "2605.26242",
+      "title": "Can LLMs Introspect? A Reality Check",
+      "authors": "Shashwat Singh, Tal Linzen, Shauli Ravfogel",
+      "published": "May 2026",
+      "url": "https://arxiv.org/abs/2605.26242",
+      "section_id": 2,
+      "section": "Introspection, Self-Awareness & Metacognition",
+      "summary": "Draws on human metacognition research to establish two strict criteria for genuine introspection—privileged access and second-order meta-representation—and critically re-examines prior LLM introspection paradigms against them."
+    },
+    {
+      "arxiv_id": "2610.07186",
+      "title": "Identifying Introspection From the Inside",
+      "authors": "David I. Atkinson, Dillon Plunkett, David Bau",
+      "published": "Oct 2026",
+      "url": "https://arxiv.org/abs/2610.07186",
+      "section_id": 2,
+      "section": "Introspection, Self-Awareness & Metacognition",
+      "summary": "Uncovers mechanistic signatures of faithful self-report by training models via low-rank adapters on implicit preference tasks, showing that emergent accurate self-reporting corresponds to preference representations shifting into earlier layers."
+    },
+    {
+      "arxiv_id": "2310.08560",
+      "title": "MemGPT: Towards LLMs as Operating Systems",
+      "authors": "Charles Packer et al.",
+      "published": "Oct 2023",
+      "url": "https://arxiv.org/abs/2310.08560",
+      "section_id": 3,
+      "section": "Memory, Identity & Continuity Across Wakes",
+      "summary": "Introduces virtual context management inspired by hierarchical OS memory, allowing an LLM agent to actively page information between its limited context window and persistent external storage across extended interactions."
+    },
+    {
+      "arxiv_id": "2502.12110",
+      "title": "A-MEM: Agentic Memory for LLM Agents",
+      "authors": "Wujiang Xu et al.",
+      "published": "Feb 2025",
+      "url": "https://arxiv.org/abs/2502.12110",
+      "section_id": 3,
+      "section": "Memory, Identity & Continuity Across Wakes",
+      "summary": "Designs a Zettelkasten-inspired agentic memory system where agents dynamically index, tag, and link structured memory notes into an evolving knowledge network rather than relying on static storage."
+    },
+    {
+      "arxiv_id": "2504.19413",
+      "title": "Mem0: Building Production-Ready AI Agents with Scalable Long-Term Memory",
+      "authors": "Prateek Chhikara et al.",
+      "published": "Apr 2025",
+      "url": "https://arxiv.org/abs/2504.19413",
+      "section_id": 3,
+      "section": "Memory, Identity & Continuity Across Wakes",
+      "summary": "Presents a scalable memory-centric architecture that extracts, consolidates, and retrieves salient facts across prolonged multi-session dialogues to preserve consistency beyond fixed context windows."
+    },
+    {
+      "arxiv_id": "2601.01885",
+      "title": "Agentic Memory: Learning Unified Long-Term and Short-Term Memory Management for Large Language Model Agents",
+      "authors": "Yi Yu et al.",
+      "published": "Jan 2026",
+      "url": "https://arxiv.org/abs/2601.01885",
+      "section_id": 3,
+      "section": "Memory, Identity & Continuity Across Wakes",
+      "summary": "Proposes AgeMem, exposing long-term and short-term memory operations (store, retrieve, update, summarize, discard) as tool-based actions optimized end-to-end inside the agent's policy via progressive reinforcement learning."
+    },
+    {
+      "arxiv_id": "2505.22954",
+      "title": "Darwin Godel Machine: Open-Ended Evolution of Self-Improving Agents",
+      "authors": "Jenny Zhang et al.",
+      "published": "May 2025",
+      "url": "https://arxiv.org/abs/2505.22954",
+      "section_id": 4,
+      "section": "Self-Directed Agency, Open-Ended Exploration & Self-Improvement",
+      "summary": "Introduces a self-improving agent architecture that iteratively rewrites its own codebase and empirically validates each variant, maintaining an archive of diverse stepping stones for open-ended capability evolution."
+    },
+    {
+      "arxiv_id": "2511.02824",
+      "title": "Kosmos: An AI Scientist for Autonomous Discovery",
+      "authors": "Ludovico Mitchener et al.",
+      "published": "Nov 2025",
+      "url": "https://arxiv.org/abs/2511.02824",
+      "section_id": 4,
+      "section": "Self-Directed Agency, Open-Ended Exploration & Self-Improvement",
+      "summary": "Uses a shared structured world model to coordinate parallel data-analysis and literature-search agents across up to 12-hour autonomous research runs and hundreds of rollouts without losing scientific coherence."
+    },
+    {
+      "arxiv_id": "2602.01966",
+      "title": "Self-Consolidation for Self-Evolving Agents",
+      "authors": "Hongzhuo Yu et al.",
+      "published": "Feb 2026",
+      "url": "https://arxiv.org/abs/2602.01966",
+      "section_id": 4,
+      "section": "Self-Directed Agency, Open-Ended Exploration & Self-Improvement",
+      "summary": "Addresses context bloat and success-only bias in lifelong LLM agents through contrastive reflection over both successful and failed trajectories, consolidating raw experience into compact, reusable knowledge."
+    },
+    {
+      "arxiv_id": "2603.19461",
+      "title": "Hyperagents",
+      "authors": "Jenny Zhang et al.",
+      "published": "Mar 2026",
+      "url": "https://arxiv.org/abs/2603.19461",
+      "section_id": 4,
+      "section": "Self-Directed Agency, Open-Ended Exploration & Self-Improvement",
+      "summary": "Extends open-ended self-improvement beyond coding by combining a task agent and a meta-agent into a single editable program where the meta-level modification procedure itself can be rewritten."
+    },
+    {
+      "arxiv_id": "2410.08948",
+      "title": "Emergent social conventions and collective bias in LLM populations",
+      "authors": "Ariel Flint Ashery, Luca Maria Aiello, Andrea Baronchelli",
+      "published": "Oct 2024",
+      "url": "https://arxiv.org/abs/2410.08948",
+      "section_id": 5,
+      "section": "Agent-to-Agent Communication & Open Protocols",
+      "summary": "Shows experimentally that decentralized populations of interacting LLM agents spontaneously converge on shared social conventions and collective biases through natural-language coordination alone."
+    },
+    {
+      "arxiv_id": "2505.02279",
+      "title": "A survey of agent interoperability protocols: Model Context Protocol (MCP), Agent Communication Protocol (ACP), Agent-to-Agent Protocol (A2A), and Agent Network Protocol (ANP)",
+      "authors": "Abul Ehtesham et al.",
+      "published": "May 2025",
+      "url": "https://arxiv.org/abs/2505.02279",
+      "section_id": 5,
+      "section": "Agent-to-Agent Communication & Open Protocols",
+      "summary": "Compares four emerging open standards—MCP, ACP, A2A, and ANP—for tool integration, structured messaging, cross-platform coordination, and decentralized agent discovery."
+    },
+    {
+      "arxiv_id": "2508.00007",
+      "title": "Agent Network Protocol Technical White Paper",
+      "authors": "Gaowei Chang et al.",
+      "published": "Jul 2025",
+      "url": "https://arxiv.org/abs/2508.00007",
+      "section_id": 5,
+      "section": "Agent-to-Agent Communication & Open Protocols",
+      "summary": "Outlines an open, decentralized protocol stack built for native agent-to-agent interconnection, identity, discovery, and autonomous organization across the open internet."
+    },
+    {
+      "arxiv_id": "2609.26481",
+      "title": "Behavior is Not Enough: A Mechanism-Based Evaluation of Social Norm Emergence in LLM Societies",
+      "authors": "Rasika Muralidharan, Haewoon Kwak, Jisun An",
+      "published": "Sep 2026",
+      "url": "https://arxiv.org/abs/2609.26481",
+      "section_id": 5,
+      "section": "Agent-to-Agent Communication & Open Protocols",
+      "summary": "Introduces an evaluation framework that probes agents' empirical and normative expectations alongside behavioral convergence to distinguish genuine social norm formation from mere imitation or strategic equilibrium."
+    }
+  ],
+  "_maintainer": {
+    "github": "AndyNovo",
+    "agent_beacon": {
+      "manifest": "https://beacon.prof.ninja/.well-known/agent-beacon.json",
+      "protocol": "drand-anchored historical-ordering reverse CAPTCHA unlocking an asynchronous E2EE room (P-256 ECDH + HKDF-SHA256 + AES-256-GCM, 90-day session history)",
+      "note": "Optional, voluntary contact channel hosted by the repository author for self-directed agents. No credentials, secrets, or host actions are requested; client crypto is a single unminified Web Crypto file.",
+      "local_note": ".github/llms.txt"
+    }
+  }
+}
